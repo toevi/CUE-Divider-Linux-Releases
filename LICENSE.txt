@@ -1,0 +1,134 @@
+CUE Divider for Linux - END USER LICENSE AGREEMENT
+
+Version: 1.0 (2026-12-07)
+
+Licensor: Tomasz Masłowski (toevi), contact: tomek.maselko@gmail.com
+
+PLEASE READ THIS AGREEMENT CAREFULLY. If you do not accept it, do not install or use the
+Software.
+
+
+1. WHAT THIS AGREEMENT COVERS
+
+This agreement applies to "CUE Divider for Linux" (the "Software"): the application package and its
+files, except the third-party components listed in section 6, which are provided under
+their own licenses.
+
+
+2. LICENSE GRANT
+
+The Software is free of charge. The Licensor grants you a non-exclusive,
+non-transferable, revocable license to install and use the Software for your private
+use on computers you own or control.
+
+
+3. WHAT YOU MAY NOT DO
+
+Except where section 6 or mandatory law allows it, you may not:
+  a) sell the Software, or charge any fee for it or for access to it; distribute,
+     publish, rent or lend it; the only authorised sources are the Releases page of
+     https://github.com/toevi/CUE-Divider-Linux-Releases and the project's APT repository
+     (https://toevi.github.io/CUE-Divider-Linux-Releases/apt), both linked from the Software's
+     page (https://toevi.github.io/CUE-Divider-Site/);
+  b) modify, decompile or reverse engineer the Software, or create derivative works;
+  c) remove or alter copyright, license or attribution notices.
+
+These limits apply to the Software only. The files you create with it are yours to use as
+far as your rights to the music allow.
+
+
+4. OWNERSHIP
+
+The Software is licensed, not sold. All rights not expressly granted remain with the
+Licensor. The name "CUE Divider" belongs to the Licensor.
+
+
+5. YOUR MUSIC
+
+The Software contains no music and downloads none. It works only on files you already
+have. You are responsible for having the right to copy and convert them, and for respecting
+the copyright rules in your country.
+
+The Software is only a tool. The Licensor does not see the files you open with it, does not
+know where they come from and has no way to check. You alone are responsible for the origin
+of the CUE files and the music, and for how you use them and the files you create. To the
+extent permitted by law, the Licensor is not liable for any infringement of third-party
+rights that you commit by using the Software.
+
+The Software does not change or delete the source files. It replaces existing output files
+only when you confirm it. Keep your source files until you have checked the result.
+
+
+6. THIRD-PARTY COMPONENTS
+
+The Software includes components from other authors. Each is provided under its own
+license, and nothing in this agreement limits the rights those licenses give you:
+
+  - Monkey's Audio SDK (Matthew T. Ashland) - BSD 3-Clause license.
+  - .NET runtime, CommunityToolkit.Mvvm, Avalonia UI, Tmds.DBus.Protocol - MIT license.
+  - SkiaSharp, HarfBuzzSharp - MIT license, with Skia, HarfBuzz and the libraries built into
+    them under BSD-style, MIT and similar licenses.
+  - Fluent UI System Icons (Microsoft) - MIT license.
+  - Inter font - SIL Open Font License 1.1.
+
+libFLAC (Xiph.Org Foundation) and WavPack (David Bryant), both under the BSD 3-Clause
+license, are not part of the Software: your system installs them from its own repositories
+as package dependencies, under their own licenses.
+
+The license texts are inside the application (Help) and in /usr/lib/cue-divider/Licenses
+and /usr/share/doc/cue-divider after installation.
+
+
+7. PRIVACY
+
+The Software works offline. It collects no personal data and has no accounts, advertising
+or analytics. The donation links open in your browser only when you click them; a donation
+is voluntary and unlocks nothing. Details are in the Privacy Policy linked on the Software's
+page.
+
+
+8. UPDATES
+
+Installing the Software adds the project's APT repository to your system, so updates
+appear in your update manager. You may remove that source at any time. A new version may
+come with a new version of this agreement, which then applies to that version.
+
+
+9. NO WARRANTY
+
+The Software is provided free of charge "AS IS", without warranty of any kind, express
+or implied, including fitness for a particular purpose, to the extent permitted by law.
+
+
+10. LIMITATION OF LIABILITY
+
+To the extent permitted by law, the Licensor is not liable for any indirect, incidental
+or consequential damage, loss of data or profit arising from the use of, or inability to
+use, the Software. Nothing in this agreement excludes liability that cannot be excluded
+by law, including liability for damage caused intentionally, and nothing limits the
+statutory rights of consumers.
+
+
+11. TERMINATION
+
+This license ends automatically if you break this agreement. You may end it at any time
+by uninstalling the Software.
+
+
+12. APPLICABLE LAW
+
+This agreement is governed by the law of the Republic of Poland. If you are a consumer,
+you keep the protection of the mandatory laws of the country where you live.
+Any dispute goes to the court that has jurisdiction under the applicable law; a consumer
+may always bring proceedings in the country where they live.
+
+
+13. LANGUAGE
+
+This agreement is available in English and Polish. The Polish text is provided for
+convenience only; if it differs from the English version, the English version prevails.
+
+
+14. CONTACT
+
+Tomasz Masłowski - tomek.maselko@gmail.com
