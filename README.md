@@ -14,9 +14,9 @@ This repository holds only the releases; the source code is private.
 | Platform | Where |
 |---|---|
 | **Linux** (amd64, `.deb`) | [![Download from GitHub Releases](https://img.shields.io/badge/GitHub_Releases-download_.deb-2E9E5B?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/toevi/CUE-Divider-Linux-Releases/releases/latest) |
-| **Windows 10/11** | Microsoft Store, linked from the website |
+| **Windows 11** (x64) | [![Get it from the Microsoft Store](https://img.shields.io/badge/Microsoft_Store-get_it-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9NPGD35441F4) |
 
-Website: <https://toevi.github.io/CUE-Divider-Site/>
+Website: <https://toevi.github.io/CUE-Divider-Site/> · Privacy policy: <https://toevi.github.io/CUE-Divider-Site/#privacy>
 
 The Linux app is distributed **only through this project's Releases page and its APT repository**. A copy from
 anywhere else may have been altered.
